@@ -1,4 +1,4 @@
-SDK 支持通过插件来对功能进行扩展。具体的使用方法与创建方法请参阅 https://leancloud.cn/docs/realtime_guide-js.html#插件 。
+从 v3.1.0 起，SDK 支持通过插件来对功能进行扩展。具体的使用方法与创建方法请参阅 https://leancloud.cn/docs/realtime_guide-js.html#插件 。
 
 插件列表
 ----
